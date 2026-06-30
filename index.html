@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Loader -->
+
+<div id="loader">
+
+<div class="loader-content">
+
+<div class="loader-heart">❤️</div>
+
+<h2>Preparing Your Surprise...</h2>
+
+<div class="progress">
+
+<span></span>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Floating Background -->
+
+<div id="stars"></div>
+
+<div id="hearts"></div>
+
+<div id="sparkles"></div>
+
+<!-- Music -->
+
+<audio id="bgMusic" loop>
+
+<source src="music.mp3" type="audio/mp3">
+
+</audio>
+
+<!-- Music Button -->
+
+<button id="musicBtn">
+
+🔊
+
+</button>
+
+<!-- Welcome Screen -->
+
+<section class="screen active" id="welcome">
+
+<div class="glass">
+
+<h1>Birthday Surprise</h1>
+
+<p>
+
+Create a beautiful surprise for someone special ❤️
+
+</p>
+
+<input
+
+type="text"
+
+id="yourName"
+
+placeholder="Your Name"
+
+>
+
+<input
+
+type="text"
+
+id="friendName"
+
+placeholder="Birthday Person Name"
+
+>
+
+<button id="startBtn">
+
+Start Surprise 🎁
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Intro -->
+
+<section class="screen" id="intro">
+
+<div class="glass">
+
+<h1 id="typingText"></h1>
+
+<p class="introText">
+
+Every birthday is a new beginning,
+
+a new blessing,
+
+and another chance
+
+to create unforgettable memories.
+
+</p>
+
+<button id="introNext">
+
+Continue ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Gift -->
+
+<section class="screen" id="giftPage">
+
+<div class="glass">
+
+<h2>
+
+A Special Gift Is Waiting...
+
+</h2>
+
+<div id="giftBox">
+
+<div class="gift-top"></div>
+
+<div class="gift-body"></div>
+
+<div class="gift-ribbon-v"></div>
+
+<div class="gift-ribbon-h"></div>
+
+</div>
+
+<p>
+
+Tap the gift box
+
+</p>
+
+</div>
+
+</section>
+
+<!-- Surprise -->
+
+<section class="screen" id="surprisePage">
+
+<div class="glass">
+
+<h1>
+
+Happy Birthday
+
+</h1>
+
+<h2 id="birthdayName">
+
+Friend
+
+</h2>
+
+<p>
+
+May your smile never fade,
+
+your dreams come true,
+
+and every new day
+
+bring happiness into your life.
+
+</p>
+
+<button id="letterBtn">
+
+Open Letter 💌
+
+</button>
+
+</div>
+
+</section><!-- Letter -->
+
+<section class="screen" id="letterPage">
+
+<div class="glass letter-card">
+
+<h1>💌</h1>
+
+<h2>For You</h2>
+
+<p id="letterText">
+
+Happy Birthday!
+
+Today is your special day,
+
+and I just want to remind you
+
+how amazing you truly are.
+
+May your life always be filled
+
+with love,
+
+happiness,
+
+good health,
+
+and endless success.
+
+Keep smiling,
+
+keep shining,
+
+and never stop believing
+
+in yourself.
+
+You deserve every happiness
+
+this world has to offer.
+
+Have a wonderful birthday ❤️
+
+</p>
+
+<button id="cakeBtn">
+
+Birthday Cake 🎂
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Cake -->
+
+<section class="screen" id="cakePage">
+
+<div class="glass">
+
+<h2>
+
+Make A Wish ✨
+
+</h2>
+
+<div class="cake">
+
+<div class="cake-top"></div>
+
+<div class="cake-middle"></div>
+
+<div class="cake-bottom"></div>
+
+<div class="icing"></div>
+
+<div class="candle">
+
+<div class="flame" id="flame"></div>
+
+</div>
+
+</div>
+
+<p>
+
+Click below to blow the candle.
+
+</p>
+
+<button id="blowBtn">
+
+Blow Candle 🕯️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Final -->
+
+<section class="screen" id="finalPage">
+
+<div class="glass">
+
+<h1>
+
+🎉 Happy Birthday 🎉
+
+</h1>
+
+<h2 id="finalFriendName">
+
+Friend
+
+</h2>
+
+<p>
+
+May your smile always stay bright,
+
+your heart stay happy,
+
+and every dream
+
+become reality.
+
+Wishing you joy,
+
+success,
+
+peace,
+
+love,
+
+and countless beautiful memories.
+
+Have the best birthday ever ❤️
+
+</p>
+
+<button id="replayBtn">
+
+Replay Surprise 🔄
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Confetti -->
+
+<div id="confetti-container"></div>
+
+<!-- Balloons -->
+
+<div id="balloons">
+
+<span>🎈</span>
+
+<span>🎈</span>
+
+<span>🎈</span>
+
+<span>🎈</span>
+
+<span>🎈</span>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+Made With ❤️
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
